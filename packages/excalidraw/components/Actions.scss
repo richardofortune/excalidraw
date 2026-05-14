@@ -35,7 +35,6 @@
 // when there's no minimap toggle
 .reset-zoom-button {
   border-left: 0 !important;
-  border-right: 0 !important;
   padding: 0 0.625rem !important;
   width: 3.75rem !important;
   justify-content: center;
@@ -64,6 +63,15 @@
   .zoom-button {
     transition: visibility var(--zen-mode-transition-duration);
   }
+}
+
+.fit-zoom-button {
+  border-left: 0 !important;
+  border-right: 0 !important;
+  padding: 0 0.625rem !important;
+  width: 3rem !important;
+  justify-content: center;
+  color: var(--text-primary-color);
 }
 
 .zoom-out-button {

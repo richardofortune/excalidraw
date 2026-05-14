@@ -664,6 +664,7 @@ export const DEFAULT_ELEMENT_PROPS: {
 
 export const LIBRARY_SIDEBAR_TAB = "library";
 export const CANVAS_SEARCH_TAB = "search";
+export const RECENT_FILES_SIDEBAR_TAB = "recentFiles";
 
 export const DEFAULT_SIDEBAR = {
   name: "default",
@@ -706,6 +707,7 @@ export const EDITOR_LS_KEYS = {
   PUBLISH_LIBRARY: "publish-library-data",
   // TEMPORARY (see MinimapAnnouncementDot)
   MINIMAP_ANNOUNCEMENT_DISMISSED: "excalidraw-minimap-announcement-dismissed",
+  RECENT_FILES: "recent-files",
 } as const;
 
 /**
