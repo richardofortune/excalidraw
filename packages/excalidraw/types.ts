@@ -222,6 +222,7 @@ export type StaticCanvasAppState = Readonly<
     selectedElementsAreBeingDragged: AppState["selectedElementsAreBeingDragged"];
     gridSize: AppState["gridSize"];
     gridStep: AppState["gridStep"];
+    gridStyle: AppState["gridStyle"];
     frameRendering: AppState["frameRendering"];
     currentHoveredFontFamily: AppState["currentHoveredFontFamily"];
     hoveredElementIds: AppState["hoveredElementIds"];
@@ -447,6 +448,7 @@ export interface AppState extends ElementsState {
   zenModeEnabled: boolean;
   minimapEnabled: boolean;
   gridStep: number;
+  gridStyle: "lines" | "dots" | "crosses";
 
   fileHandle: FileSystemFileHandle | null;
   collaborators: Map<SocketId, Collaborator>;
