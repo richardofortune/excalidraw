@@ -16,6 +16,7 @@ export * from "./containerCache";
 export * from "./cropElement";
 export * from "./distance";
 export * from "./distribute";
+export * from "./transpose";
 export * from "./dragElements";
 export * from "./duplicate";
 export * from "./elbowArrow";

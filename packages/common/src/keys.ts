@@ -26,6 +26,7 @@ export const CODES = {
   R: "KeyR",
   S: "KeyS",
   W: "KeyW",
+  T: "KeyT",
 } as const;
 
 export const KEYS = {

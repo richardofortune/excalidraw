@@ -37,6 +37,7 @@ export type ShortcutName =
       | "viewMode"
       | "flipHorizontal"
       | "flipVertical"
+      | "transpose"
       | "hyperlink"
       | "toggleElementLock"
       | "resetZoom"
@@ -114,6 +115,7 @@ const shortcutMap: Record<ShortcutName, string[]> = {
   alignRight: [getShortcutKey("CtrlOrCmd+Shift+Right")],
   distributeHorizontally: [getShortcutKey("Alt+H")],
   distributeVertically: [getShortcutKey("Alt+V")],
+  transpose: [getShortcutKey("Alt+T")],
   viewMode: [getShortcutKey("Alt+R")],
   hyperlink: [getShortcutKey("CtrlOrCmd+K")],
   toggleElementLock: [getShortcutKey("CtrlOrCmd+Shift+L")],
