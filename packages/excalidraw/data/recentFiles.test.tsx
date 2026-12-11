@@ -1,7 +1,7 @@
 import React from "react";
 
 import { reseed } from "@excalidraw/common";
-import { CaptureUpdateAction } from "@excalidraw/element";
+import { CaptureUpdateAction } from "@excalidraw/history";
 
 import * as overwriteConfirmStateModule from "../components/OverwriteConfirm/OverwriteConfirmState";
 import { actionNewScene } from "../actions";

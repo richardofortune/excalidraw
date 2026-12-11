@@ -1,4 +1,4 @@
-import { CaptureUpdateAction } from "@excalidraw/element";
+import { CaptureUpdateAction } from "@excalidraw/history";
 
 import {
   backupCurrentSceneToRecentFiles,
@@ -10,7 +10,11 @@ import {
 import { useAtomValue } from "../editor-jotai";
 import { t } from "../i18n";
 
-import { useApp, useExcalidrawAppState, useExcalidrawElements } from "./App";
+import {
+  useApp,
+  useExcalidrawAppState,
+  useExcalidrawElements,
+} from "./App.context";
 import { Button } from "./Button";
 import { CloseIcon, LoadIcon } from "./icons";
 

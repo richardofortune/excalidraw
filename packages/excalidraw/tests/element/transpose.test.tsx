@@ -1,13 +1,8 @@
-import { actionTranspose } from "@excalidraw/excalidraw/actions";
-import { Excalidraw } from "@excalidraw/excalidraw";
-
-import { API } from "@excalidraw/excalidraw/tests/helpers/api";
-import { Keyboard } from "@excalidraw/excalidraw/tests/helpers/ui";
-import {
-  act,
-  render,
-  unmountComponent,
-} from "@excalidraw/excalidraw/tests/test-utils";
+import { actionTranspose } from "../../actions/index";
+import { Excalidraw } from "../../index";
+import { API } from "../helpers/api";
+import { Keyboard } from "../helpers/ui";
+import { act, render, unmountComponent } from "../test-utils";
 
 const positions = () =>
   API.getSelectedElements()

@@ -10344,7 +10344,11 @@ class App extends React.Component<AppProps, AppState> {
       newElement,
       this.scene.getNonDeletedElementsMap(),
     );
-    this.startTextEditing({ sceneX: x, sceneY: y, container: newElement });
+    this.text.startTextEditing({
+      sceneX: x,
+      sceneY: y,
+      container: newElement,
+    });
   };
 
   private restoreReadyToEraseElements = () => {

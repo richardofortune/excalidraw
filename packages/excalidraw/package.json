@@ -136,6 +136,7 @@
     "@excalidraw/element": "workspace:*",
     "@excalidraw/fractional-indexing": "workspace:*",
     "@excalidraw/history": "workspace:*",
+    "idb-keyval": "6.0.3",
     "@excalidraw/laser-pointer": "workspace:*",
     "@excalidraw/math": "workspace:*",
     "@excalidraw/mermaid-to-excalidraw": "3.6.0",

@@ -1,5 +1,4 @@
 import {
-  CaptureUpdateAction,
   getNonDeletedElements,
   getSelectedElementsByGroup,
   isFrameLikeElement,
@@ -8,6 +7,8 @@ import {
 } from "@excalidraw/element";
 
 import { CODES, KEYS, arrayToMap } from "@excalidraw/common";
+
+import { CaptureUpdateAction } from "@excalidraw/history";
 
 import { IconButton } from "../components/IconButton";
 import { TransposeIcon } from "../components/icons";

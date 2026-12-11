@@ -12,7 +12,7 @@ import type { ExcalidrawElement } from "@excalidraw/element/types";
 import type { MaybePromise } from "@excalidraw/common/utility-types";
 
 import { cleanAppStateForExport, clearAppStateForDatabase } from "../appState";
-import { exportToCanvas } from "../scene/export";
+import { exportScene } from "../scene/export";
 
 import { isImageFileHandle, loadFromBlob } from "./blob";
 import { fileOpen, fileSave } from "./filesystem";
@@ -92,22 +92,19 @@ const renderThumbnail = async ({
     return undefined;
   }
   try {
-    const canvas = await exportToCanvas(
-      visible,
-      { ...appState, exportWithDarkMode: false },
-      files,
-      {
-        exportBackground: true,
-        viewBackgroundColor: appState.viewBackgroundColor,
+    const canvas = await exportScene({
+      type: "canvas",
+      data: {
+        elements: visible,
+        appState: cleanAppStateForExport(appState),
+        files,
       },
-      (width, height) => {
-        const scale = Math.min(2, THUMBNAIL_MAX_SIZE / Math.max(width, height));
-        const canvas = document.createElement("canvas");
-        canvas.width = Math.round(width * scale);
-        canvas.height = Math.round(height * scale);
-        return { canvas, scale };
+      config: {
+        canvasBackgroundColor: appState.viewBackgroundColor,
+        scale: (width, height) =>
+          Math.min(2, THUMBNAIL_MAX_SIZE / Math.max(width, height)),
       },
-    );
+    });
     return canvas.toDataURL("image/webp", 0.8);
   } catch (error) {
     console.warn("Could not render file thumbnail", error);

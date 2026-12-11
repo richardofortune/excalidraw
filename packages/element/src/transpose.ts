@@ -1,15 +1,17 @@
-import type { AppState } from "@excalidraw/excalidraw/types";
-
 import { updateBoundElements } from "./binding";
 import { getCommonBoundingBox } from "./bounds";
 
 import { getSelectedElementsByGroup } from "./groups";
 
-import { getNonDeletedElements } from ".";
+import { getNonDeletedElements } from "./sceneElements";
 
 import type { Scene } from "./Scene";
 
-import type { ElementsMap, NonDeletedExcalidrawElement } from "./types";
+import type {
+  ElementsMap,
+  ElementsState,
+  NonDeletedExcalidrawElement,
+} from "./types";
 
 const AXIS = {
   x: { min: "minX", max: "maxX", mid: "midX" },
@@ -28,7 +30,9 @@ const AXIS = {
 export const transposeElements = (
   selectedElements: NonDeletedExcalidrawElement[],
   elementsMap: ElementsMap,
-  appState: Readonly<AppState>,
+  appState: Readonly<
+    Pick<ElementsState, "selectedGroupIds" | "editingGroupId">
+  >,
   scene: Scene,
 ): NonDeletedExcalidrawElement[] => {
   const bounds = getCommonBoundingBox(selectedElements);
