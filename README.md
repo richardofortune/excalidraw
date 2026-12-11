@@ -49,13 +49,13 @@ cd excalidraw
 2. **Install dependencies:**
 
 ```sh
-yarn install
+pnpm install
 ```
 
 3. **Start the app:**
 
 ```sh
-yarn start
+pnpm start
 ```
 
 This launches the local development server (usually at http://localhost:3000).
@@ -64,8 +64,8 @@ This launches the local development server (usually at http://localhost:3000).
 
 ```sh
 cd excalidraw-app
-yarn install
-yarn start
+pnpm install
+pnpm start
 ```
 
 Then open http://localhost:3000 in your browser.

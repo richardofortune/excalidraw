@@ -1,5 +1,5 @@
 # Homelab deployment:
-#   yarn build:app:docker
+#   pnpm build:app:docker
 #   ./deploy.sh --subdir excalidraw-app/build ~/Documents/github/excalidraw excalidraw
 #
 # Serves THIS fork, not excalidraw/excalidraw:latest. The upstream Dockerfile

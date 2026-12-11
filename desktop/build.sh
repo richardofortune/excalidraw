@@ -3,10 +3,10 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-command -v yarn >/dev/null || source "${NVM_DIR:-$HOME/.nvm}/nvm.sh"
+command -v pnpm >/dev/null || source "${NVM_DIR:-$HOME/.nvm}/nvm.sh"
 
-(cd .. && yarn build:app:docker)
-[ -d node_modules ] || yarn install
+(cd .. && pnpm build:app:docker)
+[ -d node_modules ] || pnpm install
 ./quicklook/build.sh
-yarn electron-builder --mac dmg
+pnpm exec electron-builder --mac dmg
 echo "Built: $(ls dist/*.dmg)"

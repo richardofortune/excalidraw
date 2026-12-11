@@ -14,6 +14,8 @@ build({
   format: "iife",
   target: "safari16",
   loader: { ".woff2": "dataurl", ".wasm": "binary" },
+  // workspace packages not aliased below resolve to their sources too
+  conditions: ["excalidraw-source"],
   alias: {
     "@excalidraw/common": pkg("common/src"),
     "@excalidraw/element": pkg("element/src"),

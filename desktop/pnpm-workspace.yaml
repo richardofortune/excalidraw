@@ -1,0 +1,7 @@
+# The desktop shell is its own project, not part of the repo's workspace.
+
+# dependencies allowed to run install scripts (pnpm blocks them by default)
+allowBuilds:
+  electron: true
+  # Windows installer helper; this app only ships a macOS dmg
+  electron-winstaller: false
