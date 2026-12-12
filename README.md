@@ -58,7 +58,7 @@ pnpm install
 pnpm start
 ```
 
-This launches the local development server (usually at http://localhost:3000).
+This launches the local development server (http://localhost:3001).
 
 **To run the full-featured app (excalidraw.com clone):**
 
@@ -68,7 +68,7 @@ pnpm install
 pnpm start
 ```
 
-Then open http://localhost:3000 in your browser.
+Then open http://localhost:3001 in your browser.
 
 For more details, see the [Development Guide](https://docs.excalidraw.com/docs/introduction/development).
 
